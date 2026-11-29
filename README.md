@@ -12,7 +12,7 @@
 
 ![Project overview](assets/project-cover.svg)
 
-**Evidence:** Six project screenshots are referenced inline below. The image files are pending upload.
+**Evidence:** Six project screenshots are included inline below as implementation evidence.
 
 ## Table of contents
 
@@ -48,7 +48,7 @@ This guided GRC portfolio simulation evaluates cybersecurity risks for Greenfiel
 
 I created the three initial assessment tabs and an executive summary template in Google Docs. The fourth worksheet, POA&M, was added after the risk and gap analysis.
 
-![Executive summary workspace template](screenshots/01-workspace.png)
+![Executive summary workspace template](01-workspace.png)
 
 **Evidence:** The document template establishes the four leadership reporting sections.
 
@@ -56,7 +56,7 @@ I created the three initial assessment tabs and an executive summary template in
 
 ### 1. Establish assessment scope and inventory assets
 
-![ Asset inventory with classifications and owners ](screenshots/02-asset-inventory.png)
+![ Asset inventory with classifications and owners ](02-asset-inventory.png)
 
 **Evidence:** The spreadsheet shows the fictional company profile and 12 assets, including restricted financial and tax data.
 
@@ -66,7 +66,7 @@ The inventory documents asset IDs, names, categories, descriptions, sensitivity 
 
 ### 2. Identify and prioritize cybersecurity risks
 
-![ Risk register with calculated and color-coded severity ](screenshots/03-risk-register.png)
+![ Risk register with calculated and color-coded severity ](03-risk-register.png)
 
 **Evidence:** The register displays threat events, vulnerabilities, business consequences, likelihood, impact and calculated risk levels.
 
@@ -97,7 +97,7 @@ Risk distribution: 6 Critical, 6 High, 1 Moderate, 1 Low.
 
 ### 3. Map security gaps to NIST CSF 2.0
 
-![ NIST CSF 2.0 controls mapping ](screenshots/04-controls-mapping.png)
+![ NIST CSF 2.0 controls mapping ](04-controls-mapping.png)
 
 **Evidence:** The mapping shows category IDs, implementation statuses, current controls, gaps and related risks.
 
@@ -119,7 +119,7 @@ Detect is the weakest function by proportion of unimplemented categories. Key re
 
 ### 4. Communicate findings to leadership
 
-![ Executive summary with key findings and recommendations ](screenshots/05-executive-summary.png)
+![ Executive summary with key findings and recommendations ](05-executive-summary.png)
 
 **Evidence:** The report presents the risk distribution, weakest CSF function and prioritized recommendations.
 
@@ -129,7 +129,7 @@ The executive summary translates technical findings into business consequences a
 
 ### 5. Develop a Plan of Action and Milestones (POA&M)
 
-![ POA&M treatment milestones and projected residual risk ](screenshots/06-poam.png)
+![ POA&M treatment milestones and projected residual risk ](06-poam.png)
 
 **Evidence:** The worksheet shows mitigation decisions, deadlines, owners and projected residual scores for prioritized risks.
 
@@ -160,7 +160,7 @@ Cybersecurity risk assessment · Governance, Risk & Compliance (GRC) · NIST CSF
 
 ## Scope and limitations
 
-This is an AI-assisted, guided educational simulation, not a production audit or compliance certification. Control statuses and residual risk scores include documented assumptions. Planned controls have not been deployed or validated against a real organization. The screenshot paths are prepared for the supplied evidence package; images will render once those files are uploaded to the repository.
+This is an AI-assisted, guided educational simulation, not a production audit or compliance certification. Control statuses and residual risk scores include documented assumptions. Planned controls have not been deployed or validated against a real organization. The screenshots document the educational assessment deliverables, not production control implementation.
 
 ## References and attribution
 
