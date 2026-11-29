@@ -12,6 +12,17 @@
 
 ![Project overview](assets/project-cover.svg)
 
+**Evidence:** Six project screenshots are referenced inline below. The image files are pending upload.
+
+## Table of contents
+
+- [Project overview](#project-overview)
+- [Results at a glance](#results-at-a-glance)
+- [Implementation and evidence](#implementation-and-evidence)
+- [Lessons learned](#lessons-learned)
+- [Skills demonstrated](#skills-demonstrated)
+- [Scope and limitations](#scope-and-limitations)
+
 ## Project overview
 
 This guided GRC portfolio simulation evaluates cybersecurity risks for Greenfield & Associates, a fictional 50-person accounting firm handling client tax records, financial statements, payroll information and employee PII. The environment includes cloud accounting software, an on-premises file server and remote VPN access.
@@ -33,11 +44,33 @@ This guided GRC portfolio simulation evaluates cybersecurity risks for Greenfiel
 
 ## Implementation and evidence
 
+### 0. Set up the GRC workspace
+
+I created the three initial assessment tabs and an executive summary template in Google Docs. The fourth worksheet, POA&M, was added after the risk and gap analysis.
+
+![Executive summary workspace template](screenshots/01-workspace.png)
+
+**Evidence:** The document template establishes the four leadership reporting sections.
+
+**Why it matters:** A consistent workspace makes the assessment traceable from asset identification through remediation.
+
 ### 1. Establish assessment scope and inventory assets
+
+![ Asset inventory with classifications and owners ](screenshots/02-asset-inventory.png)
+
+**Evidence:** The spreadsheet shows the fictional company profile and 12 assets, including restricted financial and tax data.
+
+**Why it matters:** Knowing what the organization owns and who is accountable helps prioritize protection.
 
 The inventory documents asset IDs, names, categories, descriptions, sensitivity classifications and accountable owners. It contains three hardware assets, three software/service assets, four data assets and two personnel assets. Restricted tax, financial and payroll records receive particular attention.
 
 ### 2. Identify and prioritize cybersecurity risks
+
+![ Risk register with calculated and color-coded severity ](screenshots/03-risk-register.png)
+
+**Evidence:** The register displays threat events, vulnerabilities, business consequences, likelihood, impact and calculated risk levels.
+
+**Why it matters:** Consistent scoring directs limited resources toward the most consequential risks.
 
 A risk statement links threat source, threat event, vulnerability and business consequence. Likelihood and impact are rated from 1 to 5; the score is their product. Spreadsheet formulas calculate severity and conditional formatting highlights priority.
 
@@ -64,6 +97,12 @@ Risk distribution: 6 Critical, 6 High, 1 Moderate, 1 Low.
 
 ### 3. Map security gaps to NIST CSF 2.0
 
+![ NIST CSF 2.0 controls mapping ](screenshots/04-controls-mapping.png)
+
+**Evidence:** The mapping shows category IDs, implementation statuses, current controls, gaps and related risks.
+
+**Why it matters:** Connecting risks to framework outcomes makes remediation traceable.
+
 The controls mapping evaluates all 22 framework categories across six functions. Each row documents implementation status, current control, gap description and relevant risk IDs.
 
 | Function | Partial | Not implemented |
@@ -80,9 +119,21 @@ Detect is the weakest function by proportion of unimplemented categories. Key re
 
 ### 4. Communicate findings to leadership
 
+![ Executive summary with key findings and recommendations ](screenshots/05-executive-summary.png)
+
+**Evidence:** The report presents the risk distribution, weakest CSF function and prioritized recommendations.
+
+**Why it matters:** Leadership needs business-focused findings to allocate resources and make decisions.
+
 The executive summary translates technical findings into business consequences and prioritizes five recommendations by effort. It also identifies relevant taxpayer-data protection guidance, including the FTC Safeguards Rule and IRS Publication 4557.
 
 ### 5. Develop a Plan of Action and Milestones (POA&M)
+
+![ POA&M treatment milestones and projected residual risk ](screenshots/06-poam.png)
+
+**Evidence:** The worksheet shows mitigation decisions, deadlines, owners and projected residual scores for prioritized risks.
+
+**Why it matters:** A treatment plan creates measurable accountability beyond identifying gaps.
 
 All 12 Critical and High risks receive a proposed mitigation treatment, three verifiable milestones, target dates and an accountable owner. Residual likelihood and impact estimates drive automatic residual scores and severity ratings.
 
@@ -109,7 +160,7 @@ Cybersecurity risk assessment · Governance, Risk & Compliance (GRC) · NIST CSF
 
 ## Scope and limitations
 
-This is an AI-assisted, guided educational simulation, not a production audit or compliance certification. Control statuses and residual risk scores include documented assumptions. Planned controls have not been deployed or validated against a real organization. Screenshot evidence is maintained separately until uploaded.
+This is an AI-assisted, guided educational simulation, not a production audit or compliance certification. Control statuses and residual risk scores include documented assumptions. Planned controls have not been deployed or validated against a real organization. The screenshot paths are prepared for the supplied evidence package; images will render once those files are uploaded to the repository.
 
 ## References and attribution
 
